@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>qqee GOLD - ১৮০০৳ ইনস্ট্যান্ট বোনাস</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=Montserrat:wght@300;600;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --pure-gold: linear-gradient(145deg, #ffdf00, #ffb800, #b8860b);
+            --deep-black: #050505;
+            --neon-gold: 0 0 30px rgba(255, 223, 0, 0.5);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Montserrat', sans-serif; }
+
+        body {
+            background-color: var(--deep-black);
+            color: #fff;
+            display: flex;
+            justify-content: center;
+            overflow-x: hidden;
+            background-image: 
+                radial-gradient(circle at 50% -20%, #2a2a00 0%, transparent 50%),
+                radial-gradient(circle at 0% 100%, #1a1a1a 0%, transparent 30%);
+        }
+
+        .master-app {
+            width: 100%;
+            max-width: 480px;
+            min-height: 100vh;
+            background: rgba(0, 0, 0, 0.6);
+            backdrop-filter: blur(15px);
+            border: 1px solid rgba(255, 223, 0, 0.15);
+            position: relative;
+            display: flex;
+            flex-direction: column;
+        }
+
+        header { padding: 40px 20px 20px; text-align: center; }
+        .logo-box { width: 110px; height: 110px; margin: 0 auto; }
+        .logo-img { width: 100%; filter: drop-shadow(0 0 20px rgba(255, 223, 0, 0.7)); animation: crownFloat 4s infinite ease-in-out; }
+        @keyframes crownFloat { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-12px); } }
+        .brand-name { font-family: 'Cinzel', serif; font-size: 42px; letter-spacing: 6px; background: var(--pure-gold); -webkit-background-clip: text; -webkit-text-fill-color: transparent; font-weight: 900; }
+
+        /* ১৮০০ টাকা মেইন অফার কার্ড */
+        .offer-zone { 
+            margin: 10px 25px 25px; 
+            padding: 35px 20px; 
+            background: linear-gradient(135deg, rgba(255,223,0,0.15), rgba(0,0,0,0.6)); 
+            border-radius: 35px; 
+            border: 2px solid rgba(255, 223, 0, 0.3); 
+            text-align: center; 
+            box-shadow: var(--neon-gold);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .offer-zone::after {
+            content: '';
+            position: absolute;
+            top: -50%; left: -50%; width: 200%; height: 200%;
+            background: linear-gradient(45deg, transparent, rgba(255,255,255,0.1), transparent);
+            transform: rotate(45deg);
+            animation: lightSweep 4s infinite;
+        }
+        @keyframes lightSweep { 0% { margin-left: -200%; } 100% { margin-left: 200%; } }
+
+        .main-bonus { font-family: 'Cinzel', serif; font-size: 70px; font-weight: 900; color: #fff; line-height: 1; text-shadow: 0 0 25px rgba(255,223,0,0.5); }
+        .bonus-tag { background: #ffdf00; color: #000; padding: 4px 15px; border-radius: 50px; font-size: 12px; font-weight: 900; text-transform: uppercase; display: inline-block; margin-bottom: 15px; }
+
+        /* বোনাস তালিকা */
+        .bonus-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; padding: 0 25px 25px; }
+        .bonus-card { background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 223, 0, 0.1); border-radius: 15px; padding: 15px; text-align: center; }
+        .bonus-card b { color: #ffdf00; font-size: 10px; display: block; text-transform: uppercase; margin-bottom: 5px; }
+        .bonus-card h2 { font-family: 'Cinzel', serif; font-size: 18px; color: #fff; }
+        .birthday-card { grid-column: span 2; border-color: #ffdf00; background: rgba(255, 223, 0, 0.05); }
+
+        /* এজেন্ট সুবিধা */
+        .agent-section { margin: 0 25px 25px; padding: 20px; background: rgba(255, 184, 0, 0.05); border-radius: 20px; border: 1px dashed rgba(255, 223, 0, 0.3); }
+        .agent-title { color: #ffdf00; font-size: 13px; font-weight: 900; text-transform: uppercase; letter-spacing: 2px; margin-bottom: 12px; text-align: center; display: block; }
+        .agent-list { list-style: none; }
+        .agent-list li { font-size: 12px; color: #ccc; margin-bottom: 8px; display: flex; align-items: center; }
+        .agent-list li::before { content: '◈'; color: #ffdf00; margin-right: 10px; }
+
+        /* অ্যাকশন বাটন */
+        .btn-container { padding: 0 25px 30px; }
+        .reg-btn { width: 100%; padding: 22px; background: var(--pure-gold); border: none; border-radius: 100px; color: #000; font-size: 24px; font-weight: 900; text-transform: uppercase; cursor: pointer; box-shadow: 0 12px 35px rgba(184, 134, 11, 0.5); transition: 0.3s; }
+        .reg-btn:hover { transform: translateY(-3px); box-shadow: 0 15px 45px rgba(255, 184, 0, 0.6); }
+
+        .trust-grid { display: flex; justify-content: space-around; padding-bottom: 40px; }
+        .trust-item { text-align: center; opacity: 0.8; }
+        .trust-item b { font-size: 15px; color: #ffdf00; display: block; }
+        .trust-item span { font-size: 10px; text-transform: uppercase; }
+
+        footer { text-align: center; padding-bottom: 30px; font-size: 9px; color: #444; letter-spacing: 3px; }
+    </style>
+</head>
+<body>
+
+<div class="master-app">
+    <header>
+        <div class="logo-box">
+            <img src="https://i.ibb.co/Q7wPW6vG/app-download-icon-qqeebdtf6-20250525184517.png" alt="qqee-logo" class="logo-img">
+        </div>
+        <h1 class="brand-name">qqee</h1>
+    </header>
+
+    <div class="offer-zone">
+        <span class="bonus-tag">ইনস্ট্যান্ট বোনাস অ্যাক্টিভ</span>
+        <p style="font-size: 14px; color: #fff; opacity: 0.9; margin-bottom: 5px;">১০০৳ ডিপোজিট করলে পান</p>
+        <h1 class="main-bonus">১৮০০৳</h1>
+        <p style="font-size: 16px; color: #ffdf00; font-weight: 700; margin-top: 10px;">সরাসরি আপনার ওয়ালেটে!</p>
+    </div>
+
+    <div class="bonus-grid">
+        <div class="bonus-card"><b>প্রতিদিন লগইন</b><h2>৳৮৮</h2></div>
+        <div class="bonus-card"><b>সাপ্তাহিক বোনাস</b><h2>৳১৯৯</h2></div>
+        <div class="bonus-card"><b>রবিবার লাল খাম</b><h2>৳২১০০</h2></div>
+        <div class="bonus-card"><b>মাসিক বোনাস</b><h2>৳৮৮৮৮৮</h2></div>
+        <div class="bonus-card birthday-card"><b>জন্মদিন বোনাস বরাদ্দ</b><h2>$১০ বিলিয়ন ডলার</h2></div>
+    </div>
+
+    <div class="agent-section">
+        <span class="agent-title">এজেন্ট ও মেম্বার সুবিধা</span>
+        <ul class="agent-list">
+            <li>অটোমেটিক <b>২৪ ঘণ্টা</b> উইথড্রয়াল ও ডিপোজিট।</li>
+            <li>এজেন্ট হিসেবে <b>৩৫% পর্যন্ত লাইফটাইম কমিশন</b>।</li>
+            <li>বিকাশ, নগদ ও রকেটে <b>♻️আনলিমিটেড লেনদেন</b>।</li>
+            <li>প্রতিটি রেফারেলে পান <b> 💸নগদ বোনাস</b>।</li>
+        </ul>
+    </div>
+
+    <div class="btn-container">
+        <button class="reg-btn" id="regStart">রেজিস্ট্রেশন করুন</button>
+    </div>
+
+    <div class="trust-grid">
+        <div class="trust-item"><b>১ মিনিট</b><span>উইথড্রয়াল</span></div>
+        <div class="trust-item"><b>১০০%</b><span>নিরাপদ</span></div>
+        <div class="trust-item"><b>২৪/৭</b><span>সাপোর্ট</span></div>
+    </div>
+
+    <footer>PREMIUM GAMING INTERFACE // © 2026 qqee GLOBAL</footer>
+</div>
+
+<script>
+    const REG_LINK = "http://www.qqee.ai/?r=egh2848";
+    document.getElementById('regStart').addEventListener('click', function() {
+        this.innerHTML = "প্রসেসিং...";
+        window.location.href = REG_LINK;
+    });
+</script>
+
+</body>
+</html>
